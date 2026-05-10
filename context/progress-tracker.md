@@ -5,11 +5,11 @@ change.
 
 ## Current Phase
 
-- Complete
+- Editor Implementation
 
 ## Current Goal
 
-- Design system and UI primitive setup from `context/feature-specs/01-design-system.md`.
+- Implement editor base chrome components from `context/feature-specs/02-editor.md`.
 
 ## Completed
 
@@ -19,6 +19,9 @@ change.
 - Created `lib/utils.ts` with reusable `cn()` helper.
 - Mapped Ghost AI dark theme tokens in `app/globals.css` and enabled dark mode at the root layout.
 - Verified lint, TypeScript, and production build.
+- Created `components/editor/editor-navbar.tsx` with fixed-height navbar, sidebar toggle, and dark styling.
+- Created `components/editor/project-sidebar.tsx` with floating sidebar, tabs for projects, and New Project button.
+- Prepared dialog pattern using existing color tokens (no actual dialogs yet).
 
 ## In Progress
 
@@ -26,7 +29,8 @@ change.
 
 ## Next Up
 
-- Start the next feature unit from the implementation plan.
+- Integrate editor components into the main layout.
+- Implement editor canvas and core functionality.
 
 ## Open Questions
 
