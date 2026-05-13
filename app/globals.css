@@ -136,3 +136,306 @@
     @apply font-sans;
   }
 }
+
+/* Clerk Component Overrides */
+.cl-rootBox,
+.cl-signIn-root,
+.cl-signUp-root,
+.cl-form {
+  background-color: rgba(5, 6, 13, 0.95) !important;
+  color: #eef0fa !important;
+}
+
+.cl-card {
+  background-color: #0c101c !important;
+  border: 1px solid #202633 !important;
+  color: #eef0fa !important;
+  box-shadow: 0 45px 120px rgba(0, 0, 0, 0.35) !important;
+}
+
+/* Buttons */
+.cl-formButtonPrimary {
+  background-color: #2ce3ff !important;
+  color: #080809 !important;
+  font-weight: 600;
+}
+
+.cl-formButtonPrimary:hover {
+  background-color: #20c8ea !important;
+}
+
+.cl-formButtonPrimary:disabled {
+  background-color: #3a3a42 !important;
+  color: #505060 !important;
+}
+
+.cl-formButtonSecondary,
+.cl-socialButtonsBlockButton {
+  background-color: #111421 !important;
+  color: #eef0fa !important;
+  border: 1px solid #202633 !important;
+}
+
+.cl-formButtonSecondary:hover,
+.cl-socialButtonsBlockButton:hover {
+  background-color: #171c29 !important;
+}
+
+.cl-socialButtonsBlockButtonText {
+  color: #eef0fa !important;
+  font-weight: 500 !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+.cl-socialButtonsBlockButtonArrow {
+  color: #2ce3ff !important;
+}
+
+/* Inputs and Text Fields */
+.cl-input,
+.cl-formFieldInput,
+input.cl-input,
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+  background-color: #141923 !important;
+  border: 1px solid #202633 !important;
+  color: #eef0fa !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+.cl-input::placeholder,
+.cl-formFieldInput::placeholder,
+input.cl-input::placeholder,
+input[type="email"]::placeholder,
+input[type="password"]::placeholder,
+input[type="text"]::placeholder {
+  color: #7b8295 !important;
+}
+
+.cl-input:focus,
+.cl-formFieldInput:focus,
+input.cl-input:focus,
+input[type="email"]:focus,
+input[type="password"]:focus,
+input[type="text"]:focus {
+  border-color: #2ce3ff !important;
+  outline: none !important;
+  box-shadow: 0 0 0 4px rgba(44, 227, 255, 0.12) !important;
+}
+
+/* Labels */
+.cl-formFieldLabel {
+  color: #eef0fa !important;
+  font-weight: 600 !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+.cl-formFieldLabelRequired {
+  color: #2ce3ff !important;
+}
+
+/* Dividers */
+.cl-dividerLine {
+  background-color: #202633 !important;
+}
+
+.cl-dividerText {
+  color: #7b8295 !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+/* Social Buttons */
+.cl-socialButtonsBlockButton {
+  background-color: #111114 !important;
+  border: 1px solid #2a2a30 !important;
+  color: #f0f0f4 !important;
+}
+
+.cl-socialButtonsBlockButton:hover {
+  background-color: #1e1e23 !important;
+  border-color: #3a3a42 !important;
+}
+
+.cl-socialButtonsBlockButtonText {
+  color: #f0f0f4 !important;
+  font-weight: 500 !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+.cl-socialButtonIcon {
+  filter: brightness(0.95);
+}
+
+/* Footer and Links */
+.cl-footer,
+.cl-footerAction {
+  background-color: transparent !important;
+}
+
+.cl-footerActionLink,
+.cl-linkButton,
+a.cl-linkButton {
+  color: #00c8d4 !important;
+  font-weight: 500 !important;
+}
+
+.cl-footerActionLink:hover,
+.cl-linkButton:hover,
+a.cl-linkButton:hover {
+  color: #00b0ba !important;
+}
+
+/* Headers */
+.cl-headerTitle {
+  color: #f0f0f4 !important;
+  font-weight: 700 !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+.cl-headerSubtitle {
+  color: #c0c0cc !important;
+  font-family: var(--font-geist-sans) !important;
+}
+
+/* Identity Preview */
+.cl-identityPreviewText {
+  color: #c0c0cc !important;
+}
+
+.cl-identityPreviewEditButton {
+  color: #00c8d4 !important;
+}
+
+.cl-identityPreviewEditButton:hover {
+  color: #00b0ba !important;
+}
+
+/* Badges and Tags */
+.cl-badge {
+  background-color: #1e1e23 !important;
+  color: #c0c0cc !important;
+}
+
+.cl-tagInputContainer {
+  background-color: #111114 !important;
+  border: 1px solid #2a2a30 !important;
+}
+
+.cl-tag {
+  background-color: #1e1e23 !important;
+  color: #f0f0f4 !important;
+  border: none !important;
+}
+
+.cl-tag .cl-tagCloseIcon {
+  color: #808090 !important;
+}
+
+.cl-tag .cl-tagCloseIcon:hover {
+  color: #f0f0f4 !important;
+}
+
+/* Select Elements */
+.cl-selectButton {
+  background-color: #111114 !important;
+  border: 1px solid #2a2a30 !important;
+  color: #f0f0f4 !important;
+}
+
+.cl-selectButton:hover {
+  background-color: #1e1e23 !important;
+}
+
+.cl-selectSearchInput {
+  background-color: #111114 !important;
+  border: 1px solid #2a2a30 !important;
+  color: #f0f0f4 !important;
+}
+
+.cl-selectSearchInput::placeholder {
+  color: #808090 !important;
+}
+
+.cl-selectSearchItem {
+  color: #f0f0f4 !important;
+}
+
+.cl-selectSearchItem:hover {
+  background-color: #1e1e23 !important;
+}
+
+/* Alerts */
+.cl-alertBox {
+  background-color: #18181c !important;
+  border: 1px solid #2a2a30 !important;
+  color: #f0f0f4 !important;
+}
+
+.cl-alertBox.cl-alertBox__info {
+  border-color: #00c8d4 !important;
+}
+
+.cl-alertBox.cl-alertBox__warning {
+  border-color: #fbbf24 !important;
+}
+
+.cl-alertBox.cl-alertBox__error {
+  border-color: #ff4d4f !important;
+}
+
+.cl-alertBox.cl-alertBox__success {
+  border-color: #34d399 !important;
+}
+
+/* Clerk Modal and Overlays */
+.cl-modalBackdrop,
+.cl-backdrop {
+  background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.cl-modal {
+  background-color: #080809 !important;
+  border: 1px solid #2a2a30 !important;
+}
+
+.cl-profileSection {
+  background-color: #111114 !important;
+  border: 1px solid #2a2a30 !important;
+}
+
+.cl-profileSectionTitle {
+  color: #f0f0f4 !important;
+  font-weight: 600 !important;
+}
+
+.cl-profileSectionItem {
+  background-color: transparent !important;
+  color: #f0f0f4 !important;
+}
+
+.cl-profileSectionItem:hover {
+  background-color: #1e1e23 !important;
+}
+
+/* Checkbox and Radio */
+input[type="checkbox"],
+input[type="radio"] {
+  border-color: #2a2a30 !important;
+  background-color: #111114 !important;
+}
+
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+  background-color: #00c8d4 !important;
+  border-color: #00c8d4 !important;
+}
+
+/* Error States */
+.cl-formFieldErrorIcon {
+  color: #ff4d4f !important;
+}
+
+.cl-formFieldErrorText {
+  color: #ff4d4f !important;
+}

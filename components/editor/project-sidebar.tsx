@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect } from "react";
 import { Plus, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
@@ -8,6 +11,17 @@ interface ProjectSidebarProps {
 }
 
 export function ProjectSidebar({ isOpen, onClose }: ProjectSidebarProps) {
+  useEffect(() => {
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && isOpen) {
+        onClose();
+      }
+    };
+    
+    window.addEventListener("keydown", handleEscape);
+    return () => window.removeEventListener("keydown", handleEscape);
+  }, [isOpen, onClose]);
+
   return (
     <>
       {/* Backdrop */}
@@ -32,6 +46,7 @@ export function ProjectSidebar({ isOpen, onClose }: ProjectSidebarProps) {
             size="sm"
             onClick={onClose}
             className="h-8 w-8 p-0"
+            aria-label="Close sidebar"
           >
             <X className="h-4 w-4" />
           </Button>

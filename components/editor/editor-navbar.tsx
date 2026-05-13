@@ -1,4 +1,7 @@
+"use client";
+
 import { PanelLeftClose, PanelLeftOpen } from "lucide-react";
+import { UserButton } from "@clerk/nextjs";
 import { Button } from "@/components/ui/button";
 
 interface EditorNavbarProps {
@@ -15,6 +18,8 @@ export function EditorNavbar({ isSidebarOpen, onToggleSidebar }: EditorNavbarPro
           size="sm"
           onClick={onToggleSidebar}
           className="h-8 w-8 p-0"
+          aria-label="Toggle project sidebar"
+          aria-expanded={isSidebarOpen}
         >
           {isSidebarOpen ? (
             <PanelLeftClose className="h-4 w-4" />
@@ -24,8 +29,8 @@ export function EditorNavbar({ isSidebarOpen, onToggleSidebar }: EditorNavbarPro
         </Button>
       </div>
       <div className="flex-1" />
-      <div className="flex items-center">
-        {/* Right section - empty for now */}
+      <div className="flex items-center gap-2">
+        <UserButton afterSignOutUrl="/sign-in" />
       </div>
     </div>
   );
